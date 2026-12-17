@@ -1,0 +1,5 @@
+Infos zu .editorconfig:
+https://learn.microsoft.com/en-us/visualstudio/ide/create-portable-custom-editor-options?view=visualstudio
+
+Serilog als Logging-Library:
+https://serilog.net/
